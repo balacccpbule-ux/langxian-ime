@@ -1,0 +1,55 @@
+schema:
+  schema_id: langxian
+  name: 咕咕嗷呜拼音 · 小狼毫
+  version: "0.7.5"
+switches:
+  - name: ascii_mode
+    reset: 0
+    states: [中文, English]
+  - name: full_shape
+    reset: 0
+    states: [半角, 全角]
+  - name: ascii_punct
+    reset: 0
+    states: [中文标点, 英文标点]
+engine:
+  processors: [ascii_composer, recognizer, key_binder, speller, punctuator, selector, navigator, express_editor]
+  segmentors: [ascii_segmentor, matcher, abc_segmentor, punct_segmentor, fallback_segmentor]
+  translators: [punct_translator, script_translator]
+  filters: [uniquifier]
+speller:
+  alphabet: abcdefghijklmnopqrstuvwxyz
+  delimiter: " '"
+  algebra:
+    - derive/^([ln])ve$/$1ue/
+    - derive/ing$/in/
+    - derive/in$/ing/
+    - abbrev/^([a-z]).+$/$1/
+    - abbrev/^([zcs]h).+$/$1/
+translator:
+  dictionary: langxian
+  enable_user_dict: false
+  enable_sentence: true
+  enable_completion: false
+  spelling_hints: 0
+menu:
+  page_size: 6
+ascii_composer:
+  good_old_caps_lock: true
+  switch_key:
+    Shift_L: commit_code
+    Shift_R: commit_code
+    Control_L: noop
+    Control_R: noop
+    Caps_Lock: clear
+key_binder:
+  bindings:
+    - {when: paging, accept: minus, send: Page_Up}
+    - {when: has_menu, accept: equal, send: Page_Down}
+recognizer:
+  patterns:
+    email: "^[a-z][-_.0-9a-z]*@.*$"
+    uppercase: "[A-Z][-_+.'0-9A-Za-z]*$"
+    url: "^(www[.]|https?:|ftp:|mailto:).*$|^[a-z]+[.].+$"
+punctuator:
+  import_preset: default

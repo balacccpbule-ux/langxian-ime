@@ -1,0 +1,81 @@
+{
+  "rime_ice": {
+    "url": "https://github.com/iDvel/rime-ice",
+    "license": "licenses/Rime-Ice-GPL-3.0.txt",
+    "snapshot_date": "2026-10-09",
+    "files": {
+      "data/8105.dict.yaml": "1f9a42b91dea6982baee2551981780271aeffd78876662b9c9f324e56b37b120",
+      "data/base.dict.yaml": "0418d5103d8e40c8fff4b686a873ad03e9836cd0419ecae0b7e1e2526312dba0"
+    }
+  },
+  "local_additions": {
+    "extra_dictionary": "data/extra.tsv",
+    "format": "pinyin TAB text TAB frequency; generated lexicon adds syllable boundaries"
+  },
+  "librime": {
+    "url": "https://github.com/rime/librime/releases/tag/1.13.1",
+    "version": "1.13.1",
+    "license": "licenses/Rime-BSD-3-Clause.txt",
+    "architectures": {
+      "x64": {
+        "url": "https://github.com/rime/librime/releases/download/1.13.1/rime-1c23358-Windows-msvc-x64.7z",
+        "archive_sha256": "05fcf8cc2d058a0186dd9f04d6e021ad41687db50dc81e85cf655dfabfdf0009",
+        "dll_sha256": "2d8f1bc3737635a11d9fb1bfca4dc9e70533633930a8a0142a81ca879c39c45b"
+      },
+      "Win32": {
+        "url": "https://github.com/rime/librime/releases/download/1.13.1/rime-1c23358-Windows-msvc-x86.7z",
+        "archive_sha256": "22cb6288a5b30fd47e63ea56a5e0620c7198dbb178570da148cc33e4b589147f",
+        "dll_sha256": "cd3ccdb56cb5dd1b8483f501130d17a1631936d29bb006426d579b383256489c"
+      }
+    },
+    "api_header": "src/engine/librime/rime_api.h",
+    "api_header_sha256": "85caf744b4e5405a9a1de9c7aef3affc4ae315f4ae5d7ebdd08e191a2c16dad4",
+    "schema": "data/rime/langxian.schema.yaml",
+    "spelling_reference": "https://github.com/rime/home/wiki/SpellingAlgebra"
+  },
+  "weasel": {
+    "upstream": "https://github.com/rime/weasel.git",
+    "commit": "9cc96e20dc71b80876b12f689bb5863c76c2a7ed",
+    "license": "LICENSE",
+    "modified": [
+      "RimeWithWeasel/RimeWithWeasel.cpp",
+      "RimeWithWeasel/RimeWithWeasel.vcxproj",
+      "RimeWithWeasel/WeaselUtility.cpp",
+      "WeaselIME/WeaselIME.rc",
+      "WeaselIPC/Committer.cpp",
+      "WeaselIPC/PipeChannel.cpp",
+      "WeaselIPC/ResponseParser.cpp",
+      "WeaselIPC/WeaselClientImpl.cpp",
+      "WeaselIPC/WeaselClientImpl.h",
+      "WeaselIPCServer/WeaselServerImpl.cpp",
+      "WeaselIPCServer/WeaselServerImpl.h",
+      "WeaselServer/WeaselServer.rc",
+      "WeaselServer/WeaselServerApp.cpp",
+      "WeaselTSF/CandidateList.cpp",
+      "WeaselTSF/CandidateList.h",
+      "WeaselTSF/Compartment.cpp",
+      "WeaselTSF/Composition.cpp",
+      "WeaselTSF/EditSession.cpp",
+      "WeaselTSF/Enhancements.cpp",
+      "WeaselTSF/KeyEventSink.cpp",
+      "WeaselTSF/ThreadMgrEventSink.cpp",
+      "WeaselTSF/WeaselTSF.cpp",
+      "WeaselTSF/WeaselTSF.h",
+      "WeaselTSF/WeaselTSF.rc",
+      "WeaselTSF/WeaselTSF.vcxproj",
+      "WeaselUI/HorizontalLayout.cpp",
+      "WeaselUI/StandardLayout.cpp",
+      "WeaselUI/WeaselPanel.cpp",
+      "WeaselUI/WeaselPanel.h",
+      "WeaselUI/WeaselUI.cpp",
+      "build-local-boost.cmd",
+      "build-local.ps1",
+      "include/EnhancementProtocol.h",
+      "include/ResponseParser.h",
+      "include/RimeWithWeasel.h",
+      "include/WeaselIPC.h",
+      "include/WeaselUI.h",
+      "weasel.props"
+    ]
+  }
+}

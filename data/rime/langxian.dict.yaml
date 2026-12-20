@@ -1,0 +1,13 @@
+# Public Rime Ice vocabulary; no system user databases or history.
+---
+name: langxian
+version: "0.6.0"
+sort: by_weight
+use_preset_vocabulary: false
+import_tables:
+  - "8105"
+  - base
+...
+狼筅	lang xian	200000
+大帅比	da shuai bi	100000
+长句	chang ju	100000

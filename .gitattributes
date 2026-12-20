@@ -1,0 +1,5 @@
+* text=auto
+*.cmd text eol=crlf
+*.dict.yaml -text
+*.rc -text
+*.ico -text
